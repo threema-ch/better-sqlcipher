@@ -33,7 +33,8 @@
     "node": ">=22"
   },
   "dependencies": {
-    "node-addon-api": "^8.0.0"
+    "node-addon-api": "^8.0.0",
+    "tar": "^8.1.7"
   },
   "devDependencies": {
     "chai": "^4.3.8",
@@ -50,7 +51,7 @@
     "build-debug": "node-gyp clean && node-gyp rebuild --debug --force_build=1",
     "test": "mocha --exit --slow=75 --timeout=5000",
     "benchmark": "node benchmark",
-    "download": "bash ./deps/download.sh",
+    "download": "(cd deps && bash ./download.sh)",
     "clean": "rm -rf node_modules build prebuilds"
   },
   "license": "MIT",
