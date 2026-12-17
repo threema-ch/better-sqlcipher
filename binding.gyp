@@ -34,6 +34,7 @@
             },
             'VCLinkerTool': {
               'LinkTimeCodeGeneration': 1,
+              'AdditionalOptions': ['/Brepro', '/PDBALTPATH:%_PDB%'] # Reproducible builds
             },
           },
           'conditions': [['OS=="linux"', {
