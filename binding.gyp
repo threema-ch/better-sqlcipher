@@ -12,7 +12,7 @@
   },
   'targets': [
     {
-      'target_name': 'better_sqlite3',
+      'target_name': 'better_sqlcipher',
       'conditions': [
         ['force_build==1 or prebuild_exists==0', {
           'dependencies': ['deps/sqlcipher.gyp:sqlcipher'],
