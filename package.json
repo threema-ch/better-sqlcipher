@@ -4,6 +4,7 @@
   "description": "better-sqlite3 built with SQLCipher",
   "author": "Threema GmbH <opensource@threema.ch>",
   "main": "lib/index.js",
+  "types": "lib/index.d.ts",
   "exports": {
     ".": "./lib/index.js",
     "./linux-x64": "./lib/linux-x64.js",
