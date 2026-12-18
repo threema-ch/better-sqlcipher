@@ -1,6 +1,6 @@
 {
   "name": "better-sqlcipher",
-  "version": "13.2.0",
+  "version": "13.2.0-sqlcipher4.20.0-bearssl0.6",
   "description": "better-sqlite3 built with SQLCipher",
   "author": "Threema GmbH <opensource@threema.ch>",
   "main": "lib/index.js",

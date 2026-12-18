@@ -5,7 +5,7 @@
 
 {
   'variables': {
-    'sqlcipher_version%': '4.19.0', # Maps to SQLite 3.53.4
+    'sqlcipher_version%': '4.20.0', # Maps to SQLite 3.54.1
     'bearssl_version%': '0.6',
   },
   'target_defaults': {
